@@ -504,6 +504,8 @@ declare namespace MinecraftData {
      * List of enchantment not compatibles
      */
     exclude: string[];
+    rarity?: "common" | "uncommon" | "rare" | "very_rare";
+    supportedItems?: string[];
     /**
      * The category of enchantable items
      */
@@ -725,6 +727,12 @@ declare namespace MinecraftData {
      * Block state id associated with this item in some editions
      */
     blockStateId?: number;
+    /**
+     * Default Java item components keyed by resource location
+     */
+    components?: {
+      [k: string]: unknown;
+    };
     /**
      * Whether the item is component-based, as the item registry the server sends has it (Bedrock edition)
      */
@@ -1076,6 +1084,9 @@ declare namespace MinecraftData {
     /** `1.16 - latest`
      * entity equipment packet contains all equipment slots instead of just one */
     "allEntityEquipmentInOne": boolean;
+    /** `26.3 - latest`
+     * Entity animation sends wake and critical hit events. Swing animations use the swing_animation packet. */
+    "animateWithoutSwings": boolean;
     /** `1.17 - latest`
      * the maximum custom name length in an anvil is 50 characters instead of 35 */
     "anvilNameLengthIsFifty": boolean;

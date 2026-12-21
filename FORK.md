@@ -2,8 +2,8 @@
 
 `lantern-eight/node-minecraft-data` is a fork of [PrismarineJS/node-minecraft-data](https://github.com/PrismarineJS/node-minecraft-data)
 kept for the [Mindcraft-CE Fair-Play Integration Fork](https://github.com/lantern-eight/mindcraft-ce), a Minecraft AI
-player for Java and Bedrock Edition. It carries work that isn't in an upstream release yet: the Minecraft 26.3 data
-and our data fixes, from [lantern-eight/minecraft-data](https://github.com/lantern-eight/minecraft-data). Mindcraft
+player for Java and Bedrock Edition. It carries work that isn't in an upstream release yet: the Minecraft 26.3 and 26.4
+data and our data fixes, from [lantern-eight/minecraft-data](https://github.com/lantern-eight/minecraft-data). Mindcraft
 installs it, as its `minecraft-data` package, from a tag of the `integration` branch.
 
 The base is upstream release 3.120.0, which was upstream's `master` when this was built. The package keeps that
@@ -27,7 +27,7 @@ minecraft-data commit, so it is never done by hand.
 | Change | From | Upstream | Edition | Leaves when |
 |---|---|---|---|---|
 | minecraft-data's files are checked in instead of the submodule; `data.js` and `index.d.ts` are checked in and `prepare` is dropped, so installing needs no dev tools (`194d7f6`) | our commit | not offered: upstream publishes to npm, where the submodule is filled in; only installing from GitHub needs it | both | a minecraft-data release has everything below, and Mindcraft goes back to npm |
-| The carried data is lantern-eight/minecraft-data [`v3.120.0-int.1`](https://github.com/lantern-eight/minecraft-data/blob/v3.120.0-int.1/FORK.md) (`6e28aaa`): release 3.120.0 with the open 26.3 pull requests (#1300, #1301, #1345) and our three fixes (26.1-26.3 entity attributes, Bedrock 1.21.60 biome ids, 26.3 shears speeds). Its `FORK.md` has each one's upstream state (`194d7f6`, `aa55657`, `5005468`, `818a4e6`) | lantern-eight/minecraft-data | see that `FORK.md` | both | a minecraft-data release has them |
+| The carried data is lantern-eight/minecraft-data's `integration` at `c76db26` (after its `v3.120.0-int.1`; its [`FORK.md`](https://github.com/lantern-eight/minecraft-data/blob/integration/FORK.md) has each change's upstream state): release 3.120.0 with the open 26.3 pull requests (#1300, #1301, #1345), the open 26.4 ones (#1358, #1359) and our three fixes (26.1-26.3 entity attributes, Bedrock 1.21.60 biome ids, 26.3 shears speeds). Carried in `194d7f6`, `aa55657`, `5005468`, `818a4e6` (through 26.3) and `6709e55` (26.4) | lantern-eight/minecraft-data | see that `FORK.md` | both | a minecraft-data release has them |
 | Release 3.120.0, merged in (`b9980bd`) | upstream release | [#477](https://github.com/PrismarineJS/node-minecraft-data/pull/477) merged | both | the next release is merged |
 | `registries` and `vanillaRecipes` are handed on from the data to the loaded version (26.4 has them; older versions leave them undefined), with their types. The pull request's submodule pointer is not taken: the data here is carried as files, from lantern-eight/minecraft-data | @NextdoorPsycho's PR, head `178cb46` | [#476](https://github.com/PrismarineJS/node-minecraft-data/pull/476) open | Java | a release has #476 |
 | `tools/carry-data.sh` copies the data from a minecraft-data commit and regenerates `data.js` and `index.d.ts` (`0a8ed12`) | our commit, `tools/carry-data` | not offered: only this fork carries files | both | the first row leaves |
