@@ -1719,6 +1719,9 @@ declare namespace MinecraftData {
      */
     blockCollisionShapes: { blocks: { [name: string]: number | number[] }; shapes: { [id: string]: [number[]] } }
   
+    registries?: Record<string, { protocol_id: number, default?: string, entries: Record<string, { protocol_id: number }> }>
+    vanillaRecipes?: Record<string, { type: string, [field: string]: unknown }>
+  
     loginPacket: LoginPacket
   
     items: { [id: number]: Item }
