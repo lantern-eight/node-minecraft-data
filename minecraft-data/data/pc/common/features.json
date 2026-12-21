@@ -24,6 +24,14 @@
     ]
   },
   {
+    "name": "animateWithoutSwings",
+    "description": "Entity animation sends wake and critical hit events. Swing animations use the swing_animation packet.",
+    "versions": [
+      "26.3",
+      "latest"
+    ]
+  },
+  {
     "name": "anvilNameLengthIsFifty",
     "description": "the maximum custom name length in an anvil is 50 characters instead of 35",
     "versions": [
