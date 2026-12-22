@@ -38,6 +38,7 @@ minecraft-data commit, so it is never done by hand.
 |---|---|---|
 | `v3.120.0-int.1` | 2026-12-20 | First tag of `integration`: the old `pc26_3-combined` branch (at `818a4e6`), same data, plus `tools/carry-data.sh` and this file |
 | `v3.120.0-int.2` | 2026-12-21 | Carries lantern-eight/minecraft-data `v3.120.0-int.2`, which adds Minecraft 26.4's data, and takes #476: `registries` and `vanillaRecipes` on a loaded version |
+| `v3.120.0-int.3` | 2026-12-22 | Carries lantern-eight/minecraft-data `v3.120.0-int.3`: Bedrock's entities, effects and entity flags as the game has them |
 
 ## Working Here
 
